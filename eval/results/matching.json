@@ -1,0 +1,43 @@
+{
+ "exact_match_baseline": {
+  "precision": 1.0,
+  "recall": 0.125,
+  "f1": 0.222,
+  "true_pairs": 32,
+  "labeled_names": 152
+ },
+ "splink_raw_names": {
+  "precision": 1.0,
+  "recall": 0.125,
+  "f1": 0.222,
+  "true_pairs": 32,
+  "labeled_names": 152
+ },
+ "llm_only_baseline": {
+  "precision": 1.0,
+  "recall": 0.906,
+  "f1": 0.951,
+  "true_pairs": 32,
+  "labeled_names": 152
+ },
+ "llm_normalize_plus_splink": {
+  "precision": 1.0,
+  "recall": 0.875,
+  "f1": 0.933,
+  "true_pairs": 32,
+  "labeled_names": 152
+ },
+ "unlabeled_names": [
+  "Cr\u00e9dits \u00e0 l\u2019exportation",
+  "Dette bancaire",
+  "Dette domestique",
+  "Dette ext\u00e9rieure",
+  "Droits de tirage sp\u00e9ciaux",
+  "Hors-Eurobonds",
+  "Par APE",
+  "Par adjudication",
+  "Sukuk",
+  "TOTAL",
+  "Total"
+ ]
+}

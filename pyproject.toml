@@ -1,0 +1,43 @@
+[project]
+name = "sovereign-liability-mapper"
+version = "0.1.0"
+description = "Rebuilds a country's external public debt loan by loan from public sources, reconciles it against official figures, and flags reporting gaps."
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2",
+  "pydantic-settings>=2",
+  "psycopg[binary]>=3.1",
+  "pandas>=2",
+  "openpyxl>=3",
+  "pdfplumber>=0.11",
+  "requests>=2.31",
+  "splink>=4,<5",
+  "duckdb>=1",
+  "anthropic>=0.40",
+  "langchain>=0.3",
+  "langchain-anthropic>=0.3",
+  "mcp>=1.2",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "httpx>=0.27"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["slm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: needs a running Postgres"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

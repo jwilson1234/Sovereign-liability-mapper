@@ -1,0 +1,164 @@
+{
+ "cutoff": "2024-09-26",
+ "documents_used": [
+  "sn_bulletin_2021q4",
+  "sn_bulletin_2022q1",
+  "sn_bulletin_2023q2",
+  "sn_bulletin_2024q1",
+  "sn_bulletin_2024q2"
+ ],
+ "unit": "billion FCFA",
+ "groups": [
+  {
+   "group": "multilateral",
+   "reported_2022": 3236.0,
+   "reported_2023_pre_audit": 3602.0,
+   "known_commitments": {
+    "2020": 490.5,
+    "2021": 347.47,
+    "2022": 62.54,
+    "2023": 103.05,
+    "2024": 116.95
+   },
+   "expected_disbursements": 203.5,
+   "expected_amortization": 88.7,
+   "implied_2023": 3350.8,
+   "gap_lower_bound": -251.2,
+   "evidence": [
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Multilat\u00e9rale"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Multilat\u00e9rale"
+    ]
+   ],
+   "revised_2023": 5104.0,
+   "actual_revision": 1502.0,
+   "flagged": false
+  },
+  {
+   "group": "bilateral",
+   "reported_2022": 1713.0,
+   "reported_2023_pre_audit": 1706.0,
+   "known_commitments": {
+    "2020": 80.29,
+    "2021": 597.42,
+    "2022": 32.57,
+    "2023": 613.44,
+    "2024": 84.07
+   },
+   "expected_disbursements": 165.2,
+   "expected_amortization": 44.0,
+   "implied_2023": 1834.2,
+   "gap_lower_bound": 128.2,
+   "evidence": [
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Bilat\u00e9rale"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Bilat\u00e9rale"
+    ]
+   ],
+   "revised_2023": 2852.0,
+   "actual_revision": 1146.0,
+   "flagged": false
+  },
+  {
+   "group": "export_credit",
+   "reported_2022": 432.0,
+   "reported_2023_pre_audit": 425.0,
+   "known_commitments": {
+    "2020": 199.28,
+    "2021": 55.65,
+    "2023": 202.74,
+    "2024": 283.26
+   },
+   "expected_disbursements": 124.9,
+   "expected_amortization": 35.0,
+   "implied_2023": 521.9,
+   "gap_lower_bound": 96.9,
+   "evidence": [
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Cr\u00e9dit \u00e0 l'exportation"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Cr\u00e9dit \u00e0 l'exportation"
+    ]
+   ],
+   "revised_2023": 1118.0,
+   "actual_revision": 693.0,
+   "flagged": true
+  },
+  {
+   "group": "commercial",
+   "reported_2022": 2879.0,
+   "reported_2023_pre_audit": 3368.0,
+   "known_commitments": {
+    "2020": 173.5,
+    "2021": 717.26,
+    "2023": 687.84,
+    "2024": 967.12
+   },
+   "expected_disbursements": 493.2,
+   "expected_amortization": 233.5,
+   "implied_2023": 3138.7,
+   "gap_lower_bound": -229.3,
+   "evidence": [
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Eurobonds"
+    ],
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Banques"
+    ],
+    [
+     "sn_bulletin_2023q2",
+     15,
+     "Autre commerciale"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Eurobonds"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Banques"
+    ],
+    [
+     "sn_bulletin_2024q1",
+     15,
+     "Autre commerciale"
+    ]
+   ],
+   "revised_2023": 4306.0,
+   "actual_revision": 938.0,
+   "flagged": false
+  }
+ ],
+ "total_actual_revision_bn_fcfa": 4279.0,
+ "total_actual_revision_usd_bn": 7.22,
+ "total_gap_lower_bound_bn_fcfa": -255.4,
+ "share_of_revision_in_flagged_groups": 0.162,
+ "spearman_gap_vs_revision": -0.4,
+ "baseline_country_level": {
+  "gap_bn_fcfa": -255.4,
+  "note": "Signals that debt is missing, but not where: localization score undefined."
+ }
+}

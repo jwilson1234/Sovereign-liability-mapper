@@ -1,0 +1,153 @@
+name,entity
+ADFD,abu_dhabi_fund
+AFC,africa_finance_corp
+Africa Finance Corporation,africa_finance_corp
+ARTIGI,artigi
+Afreximbank,afreximbank
+African Export-Import Bank,afreximbank
+Agence française de développement,afd
+dont : AFD,afd
+Autre commerciale,cat_commercial_other
+Autre multilatérale,cat_multilateral_other
+Autres multilatéraux,cat_multilateral_other
+Autres dettes,cat_other_debt
+BAD,afdb
+African Dev. Bank,afdb
+BAD/FAD,afdb_group
+FAD,afdf
+BADEA,badea
+Arab Bank for Economic Dev. in Africa (BADEA),badea
+BCEAO (FMI),imf
+FMI,imf
+BEI,eib
+European Investment Bank,eib
+BID,isdb
+Islamic Dev. Bank,isdb
+BIDC,ebid
+BILATERAUX,cat_bilateral
+Bilatéraux,cat_bilateral
+Bilatérale,cat_bilateral
+BLI,bli
+BNP Paribas,bnp_paribas
+BOAD,boad
+West African Development Bank - BOAD,boad
+BPI France,bpifrance
+Banco Santander,santander
+Banque mondiale,world_bank_group
+Banques,cat_banks
+Barclays,barclays
+Belgique,belgium
+Belgium,belgium
+Bons du Trésor,cat_treasury_bills
+Brésil,brazil
+Brazil,brazil
+COMMERCIAUX,cat_commercial
+Commerciaux,cat_commercial
+Cargill,cargill
+Cassa Depositi e Prestiti,cdp
+Ceska,czech_export_bank
+Czech Export Bank,czech_export_bank
+China DevelopmentBank,china_development_bank
+Crédit Agricole CIB,credit_agricole_cib
+Crédit à l'exportation,cat_export_credit
+Crédits à l'exportation,cat_export_credit
+EXPORTATION,cat_export_credit
+Deutsche Bank,deutsche_bank
+Erste Bank,erste_bank
+Eurobonds,cat_eurobonds
+Exim Bank of China,china_exim
+dont : EXIM Chine,china_exim
+Exim Bank of Korea,korea_exim
+Eximbank of India,india_exim
+dont : EXIM Inde,india_exim
+FIDA,ifad
+International Fund for Agricultural Dev.,ifad
+Fonds saoudien pour le développement,saudi_fund
+Hapoalim,hapoalim
+ICBC,icbc
+Instituto de Crédito Oficial,ico
+dont : ICO,ico
+JBIC-JICA,japan_jbic_jica
+KBC,kbc
+KFW,kfw
+KfWIBG,kfw_ipex
+Kuwait Fund for Arab Economic Development,kuwait_fund
+MUFG,mufg
+MULTILATERAUX,cat_multilateral
+Multilatéraux,cat_multilateral
+Multilatérale,cat_multilateral
+Mizrahi,mizrahi
+Natixis,natixis
+Nordic Development Fund,nordic_development_fund
+OFID,ofid
+OPEC Fund for International Dev.,ofid
+OND,ond
+OPEP/BADEA/BID,cat_opec_badea_isdb
+Obligations du Trésor,cat_treasury_bonds
+Obligationsdu Trésor,cat_treasury_bonds
+Raiffeisen Bank,raiffeisen
+Rand Merchant Bank,rand_merchant_bank
+Société Générale CIB,socgen_cib
+Société Générale Côte d'Ivoire,socgen_ci
+Standard Chartered Bank,standard_chartered
+Sénégal 2024,bond_sn_2024
+Sénégal 2028,bond_sn_2028
+Sénégal 2031,bond_sn_2031
+Sénégal 2033,bond_sn_2033
+Sénégal 2037,bond_sn_2037
+Sénégal 2048,bond_sn_2048
+Türk Eximbank,turk_exim
+UniCredit Bank Austria,unicredit_austria
+dont : financement NDAYAN PAD,loan_ndayane_port
+dont : financement PETROSEN,loan_petrosen
+Algeria,algeria
+Argentina,argentina
+Austria,austria
+Bahamas,bahamas
+Bondholders,cat_eurobonds
+Canada,canada
+Central Bank of West African States (BCEAO),bceao
+China,china
+"Cote D`Ivoire, Republic Of",cote_divoire
+Czechia,czechia
+Denmark,denmark
+Economic Community of West African States (ECOWAS),ecowas
+European Development Fund (EDF),edf
+France,france
+"Germany, Fed. Rep. of",germany
+India,india
+International Finance Corporation,ifc
+"Iran, Islamic Republic Of",iran
+Iraq,iraq
+Israel,israel
+Italy,italy
+Japan,japan
+"Korea, Republic of",korea
+Kuwait,kuwait
+Multiple Lenders,multiple_lenders
+Netherlands,netherlands
+Norway,norway
+Oman,oman
+Panama,panama
+Russian Federation,russia
+Saudi Arabia,saudi_arabia
+South Africa,south_africa
+Spain,spain
+Sweden,sweden
+Switzerland,switzerland
+Turkiye,turkiye
+USSR,ussr
+United Arab Emirates,uae
+United Kingdom,united_kingdom
+United States,united_states
+World,cat_total_external
+World Bank-IBRD,ibrd
+World Bank-IDA,ida
+Club de Paris,cat_paris_club
+Hors Club de Paris,cat_non_paris_club
+Hors-Club de Paris,cat_non_paris_club
+Dette publique totale,cat_total_public_debt
+Dette détenue par les non-résidents,cat_nonresident
+Dette détenue par les résidents,cat_resident
+Instruments financiers,cat_financial_instruments
+TOTAL (milliards),cat_total_external

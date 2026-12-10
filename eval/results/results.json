@@ -1,0 +1,47 @@
+{
+ "extraction_cell_accuracy": 1.0,
+ "extraction_labeled_cells": 95,
+ "matching": {
+  "exact_match_baseline": {
+   "precision": 1.0,
+   "recall": 0.125,
+   "f1": 0.222,
+   "true_pairs": 32,
+   "labeled_names": 152
+  },
+  "splink_raw_names": {
+   "precision": 1.0,
+   "recall": 0.125,
+   "f1": 0.222,
+   "true_pairs": 32,
+   "labeled_names": 152
+  },
+  "llm_only_baseline": {
+   "precision": 1.0,
+   "recall": 0.906,
+   "f1": 0.951,
+   "true_pairs": 32,
+   "labeled_names": 152
+  },
+  "llm_normalize_plus_splink": {
+   "precision": 1.0,
+   "recall": 0.875,
+   "f1": 0.933,
+   "true_pairs": 32,
+   "labeled_names": 152
+  }
+ },
+ "senegal": {
+  "total_actual_revision_bn_fcfa": 4279.0,
+  "total_actual_revision_usd_bn": 7.22,
+  "share_of_revision_in_flagged_groups": 0.162,
+  "spearman_gap_vs_revision": -0.4,
+  "total_gap_lower_bound_bn_fcfa": -255.4
+ },
+ "ghana_scope_accuracy": 1.0,
+ "ghana_bond_recall": 1.0,
+ "ghana_bilateral_npv_error_pct": -0.1,
+ "ghana_bond_npv_error_pct": -3.4,
+ "llm_spend_usd_total": 2.848,
+ "eval_seconds": 1.2
+}

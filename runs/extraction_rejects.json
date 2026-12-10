@@ -1,0 +1,437 @@
+[
+ {
+  "doc_id": "sn_bulletin_2021q4",
+  "page": 5,
+  "row": {
+   "creditor_raw": "MULTILATERAUX",
+   "creditor_type": "multilateral",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-12-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2021q4",
+  "page": 5,
+  "row": {
+   "creditor_raw": "EXPORTATION",
+   "creditor_type": "export_credit",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-09-30",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2021q4",
+  "page": 5,
+  "row": {
+   "creditor_raw": "EXPORTATION",
+   "creditor_type": "export_credit",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-12-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2021q4",
+  "page": 5,
+  "row": {
+   "creditor_raw": "COMMERCIAUX",
+   "creditor_type": "commercial_other",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-03-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2021q4",
+  "page": 5,
+  "row": {
+   "creditor_raw": "COMMERCIAUX",
+   "creditor_type": "commercial_other",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-09-30",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "MULTILATERAUX",
+   "creditor_type": "multilateral",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-12-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "EXPORTATION",
+   "creditor_type": "export_credit",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-09-30",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "EXPORTATION",
+   "creditor_type": "export_credit",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-12-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "EXPORTATION",
+   "creditor_type": "export_credit",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2022-03-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "COMMERCIAUX",
+   "creditor_type": "commercial_other",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-03-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "COMMERCIAUX",
+   "creditor_type": "commercial_other",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2021-09-30",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2022q1",
+  "page": 5,
+  "row": {
+   "creditor_raw": "COMMERCIAUX",
+   "creditor_type": "commercial_other",
+   "is_subtotal": false,
+   "metric": "new_commitment",
+   "period_end": "2022-03-31",
+   "amount": 0.0,
+   "amount_text": "0,00",
+   "unit": "milliards de FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2023q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autresentreprisesfinanci\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-06-30",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2023q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autresentreprisesfinanci\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2022-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2023q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-06-30",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2023q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2022-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2023q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres dettes",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2022-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres entreprises financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-03-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres entreprises financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-03-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres dettes",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-03-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q1",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres dettes",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres entreprises financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-06-30",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres entreprises financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-06-30",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Entreprises non financi\u00e8res",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres dettes",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2024-06-30",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ },
+ {
+  "doc_id": "sn_bulletin_2024q2",
+  "page": 15,
+  "row": {
+   "creditor_raw": "Autres dettes",
+   "creditor_type": "domestic",
+   "is_subtotal": false,
+   "metric": "stock",
+   "period_end": "2023-12-31",
+   "amount": 0,
+   "amount_text": "0",
+   "unit": "M FCFA"
+  },
+  "why": "ungrounded"
+ }
+]

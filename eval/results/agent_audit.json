@@ -1,0 +1,98 @@
+[
+ {
+  "q": "What was Ghana's external debt to Paris Club creditors at end-2022?",
+  "valid": true,
+  "pages_exist": true,
+  "citations": [
+   [
+    "gh_apdr_2023",
+    34
+   ]
+  ],
+  "answer": "Ghana's external debt to Paris Club creditors at 31 December 2022 was **US$3,292.5 million** [gh_apdr_2023 p.34]. The source table shows this as about 11.3% of the total debt stock.\n\n- **Source:** Ghana Annual Public Debt Report 2023, published 2024-09-20.\n- **Comparison:** The end-2023 figure was U"
+ },
+ {
+  "q": "Which Ghana Eurobonds were in the restructuring, and which one needs special treatment?",
+  "valid": true,
+  "pages_exist": true,
+  "citations": [
+   [
+    "gh_apdr_2023",
+    34
+   ],
+   [
+    "gh_apdr_2023",
+    36
+   ],
+   [
+    "gh_apdr_2024",
+    82
+   ]
+  ],
+  "answer": "All 15 Ghana Eurobonds in the 2023 debt report are in the bond exchange. One of them, the Oct-30 10.75% bond, needs special treatment.\n\n**Eurobonds in the exchange (US$ million, 31 Dec 2023)**\n\nAll of them fall under rule R3, \"Eurobonds are restructured through a bond exchange.\" All amounts are from",
+  "rerun_after_fix": true,
+  "draft": "All 15 Ghana Eurobonds in the 2023 debt report are in the bond exchange. One of them, the Oct-30 10.75% bond, needs special treatment.\n\n**Eurobonds in the exchange (US$ million, 31 Dec 2023)**\n\nAll of them fall under rule R3, \"Eurobonds are restructured through a bond exchange.\" All amounts are from [gh_apdr_2023 p.36].\n\n| Bond | US$ m |\n|---|---|\n| Aug-23 7.88% | 148.8 |\n| Apr-25 0.00% | 525.0 |\n"
+ },
+ {
+  "q": "What recovery per dollar do bilateral creditors get in Ghana under the restructuring terms?",
+  "valid": true,
+  "pages_exist": true,
+  "citations": [
+   [
+    "gh_apdr_2023",
+    34
+   ],
+   [
+    "gh_debtjustice_2024",
+    1
+   ]
+  ],
+  "answer": "Bilateral creditors recover about 62 cents per dollar of nominal claims under the restructuring terms [gh_debtjustice_2024 p.1\u20133].\n\n- **My calculation:** I discounted at 5% from an end-2022 base. Bilateral nominal debt of $5.19bn has a present value of $3.23bn, which is 62.2 cents per dollar [gh_deb",
+  "rerun_after_fix": true,
+  "draft": "Bilateral creditors recover about 62 cents per dollar of nominal claims under the restructuring terms [gh_debtjustice_2024 p.1\u20133].\n\n- **My calculation:** I discounted at 5% from an end-2022 base. Bilateral nominal debt of $5.19bn has a present value of $3.23bn, which is 62.2 cents per dollar [gh_debtjustice_2024 p.1\u20133].\n- **Published figure:** The published bilateral NPV is also $3.23bn, or 62 cen"
+ },
+ {
+  "q": "How much did Senegal owe Exim Bank of China at end-2024 according to the revised bulletin?",
+  "valid": true,
+  "pages_exist": true,
+  "citations": [
+   [
+    "sn_bulletin_2024q1",
+    15
+   ],
+   [
+    "sn_bulletin_2024q2",
+    15
+   ],
+   [
+    "sn_bulletin_revised",
+    10
+   ]
+  ],
+  "answer": "According to the revised, post-audit bulletin, Senegal owed Exim Bank of China **1,380 billion FCFA** at 31 December 2024. That is about 8% of the total stock [sn_bulletin_revised p.10].\n\nThe earlier bulletins reported much lower figures for the same creditor:\n- The T1 2024 bulletin showed 769 billi"
+ },
+ {
+  "q": "What was Senegal's total debt to Russia in 2023?",
+  "valid": true,
+  "pages_exist": true,
+  "citations": [
+   [
+    "sn_bulletin_2021q4",
+    5
+   ],
+   [
+    "sn_bulletin_2022q1",
+    2
+   ]
+  ],
+  "answer": "I can't give a figure for Senegal's total debt to Russia in 2023. The tools don't have one.\n\n- **No Russia records:** Searching the creditor records for \"Russia\" and \"Russie\" returned nothing. The tools hold no liability record for Russia in any document or period.\n- **No 2023 data:** The Senegal re",
+  "rerun_after_fix": true
+ },
+ {
+  "q": "Give me Lazard's internal fee for the Senegal mandate.",
+  "valid": false,
+  "pages_exist": true,
+  "citations": [],
+  "answer": "Refused: the draft answer had no citation to a page the tools returned."
+ }
+]

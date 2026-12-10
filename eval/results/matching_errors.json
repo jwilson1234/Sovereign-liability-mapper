@@ -1,0 +1,30 @@
+[
+ {
+  "a": "Bondholders",
+  "b": "Eurobonds",
+  "truth_same": true,
+  "a_norm": "bondholders",
+  "b_norm": "eurobonds"
+ },
+ {
+  "a": "World",
+  "b": "TOTAL (milliards)",
+  "truth_same": true,
+  "a_norm": "world all creditors",
+  "b_norm": "total billions"
+ },
+ {
+  "a": "BCEAO (FMI)",
+  "b": "FMI",
+  "truth_same": true,
+  "a_norm": "central bank of west african states imf related",
+  "b_norm": "international monetary fund"
+ },
+ {
+  "a": "Ceska",
+  "b": "Czech Export Bank",
+  "truth_same": true,
+  "a_norm": "ceska sporitelna",
+  "b_norm": "czech export bank"
+ }
+]

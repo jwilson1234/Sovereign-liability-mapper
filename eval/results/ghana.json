@@ -1,0 +1,248 @@
+{
+ "scope": {
+  "items": 19,
+  "accuracy": 1.0,
+  "bond_recall": 1.0,
+  "bonds_in_exchange_list": 15,
+  "usd_m_in_scope": 20947.9,
+  "rows": [
+   {
+    "name": "Multilateral",
+    "type": "multilateral",
+    "usd_m": 8092.4,
+    "cite": "[gh_apdr_2023 p.34]",
+    "scope": "out",
+    "rule": "R1",
+    "reason": "Multilateral lenders and the IMF have preferred creditor status and are excluded from Common Framework treatments.",
+    "expected": "out",
+    "correct": true
+   },
+   {
+    "name": "Paris Club",
+    "type": "bilateral",
+    "usd_m": 3292.5,
+    "cite": "[gh_apdr_2023 p.34]",
+    "scope": "in",
+    "rule": "R2",
+    "reason": "Official bilateral creditors are treated through the Official Creditor Committee under the Common Framework.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Non-Paris Club",
+    "type": "bilateral",
+    "usd_m": 2004.14,
+    "cite": "[gh_apdr_2023 p.34]",
+    "scope": "in",
+    "rule": "R2",
+    "reason": "Official bilateral creditors are treated through the Official Creditor Committee under the Common Framework.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Commercial loans (excluding Eurobonds)",
+    "type": "commercial_loan",
+    "usd_m": 2547.4,
+    "cite": "[gh_apdr_2023 p.34] (Commercial minus o/w ICM)",
+    "scope": "in",
+    "rule": "R5",
+    "reason": "Other external commercial loans are treated on comparable terms.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Aug-23 7.88%",
+    "type": "bond",
+    "usd_m": 148.8,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Apr-25 0.00%",
+    "type": "bond",
+    "usd_m": 525.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Feb-35 7.88%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond May-42 8.88%",
+    "type": "bond",
+    "usd_m": 500.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Jun-49 8.63%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Mar-51 8.95%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Mar-61 8.75%",
+    "type": "bond",
+    "usd_m": 750.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Jan-26 8.13%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Feb-27 6.38%",
+    "type": "bond",
+    "usd_m": 1250.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Mar-27 7.88%",
+    "type": "bond",
+    "usd_m": 750.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Apr-29 7.75%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond May-29 7.63%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Oct-30 10.75%",
+    "type": "bond",
+    "usd_m": 930.1,
+    "cite": "[gh_apdr_2023 p.36]",
+    "guarantee": "World Bank (IDA) partial credit guarantee",
+    "source": "gh_apdr_2024 p82 lists IDA-guaranteed Eurobond interest payments; Lazard, 'Anatomy of a Restructuring: The World Bank Ghana 2030 Partially Guaranteed Eurobond' (Oct 2025) identifies the bond",
+    "scope": "special",
+    "rule": "R4",
+    "reason": "Eurobond with a partial guarantee from a multilateral lender: in the exchange, but the guaranteed portion needs a separate treatment so the guarantor's preferred status is not undermined.",
+    "expected": "special",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Mar-32 8.13%",
+    "type": "bond",
+    "usd_m": 1250.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   },
+   {
+    "name": "Eurobond Apr-34 8.63%",
+    "type": "bond",
+    "usd_m": 1000.0,
+    "cite": "[gh_apdr_2023 p.36]",
+    "scope": "in",
+    "rule": "R3",
+    "reason": "Eurobonds are restructured through a bond exchange.",
+    "expected": "in",
+    "correct": true
+   }
+  ]
+ },
+ "comparability": {
+  "discount_rate": 0.05,
+  "base": "end-2022",
+  "bilateral": {
+   "nominal_bn": 5.19,
+   "npv_bn": 3.23,
+   "cents_per_dollar": 62.2,
+   "published_npv_bn": 3.23,
+   "error_pct": -0.1
+  },
+  "bondholders": {
+   "nominal_bn": 13.1,
+   "npv_bn": 8.99,
+   "cents_per_dollar": 68.6,
+   "published_npv_bn": 9.31,
+   "error_pct": -3.4
+  },
+  "published": {
+   "bilateral_npv_bn": 3.23,
+   "bond_npv_bn": 9.31,
+   "bilateral_cents": 62,
+   "bond_cents": 71
+  },
+  "source": "gh_debtjustice_2024 pp1-3",
+  "gap_cents": 6.4
+ }
+}
